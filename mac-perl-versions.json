@@ -1,5 +1,5 @@
 {
-"_version": "20250413.001",
+"_version": "20261219.001",
 "_source": "https://github.com/briandfoy/mac-perl-versions",
 "_description": "Perl releases included in each release of Mac OS X, OS X, or macOS",
 "_data": {
@@ -269,7 +269,7 @@
 		"name": "Big Sur",
 		"arch": [ "x86-64", "arm64e" ],
 		"source": "https://opensource.apple.com/source/perl/perl-138.40.1/",
-		"os_versions": [ "11.0.1", "11.1", "11.2", "11.3"  ],
+		"os_versions": [ "11.0.1", "11.1", "11.2" ],
 		"perl_versions": [ "5.18.4", "5.28.2", "5.30.2" ],
 		"default": "5.28"
 		},
@@ -278,7 +278,7 @@
 		"name": "Big Sur",
 		"arch": [ "x86-64", "arm64e" ],
 		"source": "https://opensource.apple.com/source/perl/perl-138.100.2/",
-		"os_versions": [ "11.1.3" ],
+		"os_versions": [ "11.3" ],
 		"perl_versions": [ "5.18.4", "5.28.2", "5.30.2" ],
 		"default": "5.30"
 		},
@@ -287,7 +287,7 @@
 		"name": "Big Sur",
 		"arch": [ "x86-64", "arm64e" ],
 		"source": "https://opensource.apple.com/source/perl/perl-138.120.1/",
-		"os_versions": [ "11.1.4", "11.1.5", "11.5" ],
+		"os_versions": [ "11.4", "11.5" ],
 		"perl_versions": [ "5.18.4", "5.30.2" ],
 		"default": "5.30"
 		},
@@ -350,7 +350,52 @@
 		"name": "Sequoia",
 		"arch": [ "x86-64", "arm64e" ],
 		"source": "https://github.com/apple-oss-distributions/perl/tree/perl-163",
-		"os_versions": [  "15.0", "15.1", "15.2" ],
+		"os_versions": [  "15.0", "15.1" ],
+		"perl_versions": [ "5.34.1" ],
+		"default": "5.34"
+		},
+	"perl-165.61.2": {
+		"os": "macOS",
+		"name": "Sequoia",
+		"arch": [ "x86-64", "arm64e" ],
+		"source": "https://github.com/apple-oss-distributions/perl/tree/perl-165.61.2",
+		"os_versions": [  "15.2" ],
+		"perl_versions": [ "5.34.1" ],
+		"default": "5.34"
+		},
+	"perl-169": {
+		"os": "macOS",
+		"name": "Sequoia",
+		"arch": [ "x86-64", "arm64e" ],
+		"source": "https://github.com/apple-oss-distributions/perl/tree/perl-169",
+		"os_versions": [  "15.3", "15.4", "15.5" ],
+		"perl_versions": [ "5.34.1" ],
+		"default": "5.34"
+		},
+	"perl-171": {
+		"os": "macOS",
+		"name": "Sequoia",
+		"arch": [ "x86-64", "arm64e" ],
+		"source": "https://github.com/apple-oss-distributions/perl/tree/perl-171",
+		"os_versions": [  "15.6" ],
+		"perl_versions": [ "5.34.1" ],
+		"default": "5.34"
+		},
+	"perl-173": {
+		"os": "macOS",
+		"name": "Tahoe",
+		"arch": [ "x86-64", "arm64e" ],
+		"source": "https://github.com/apple-oss-distributions/perl/tree/perl-173",
+		"os_versions": [  "26.0", "26.1", "26.2", "26.3" ],
+		"perl_versions": [ "5.34.1" ],
+		"default": "5.34"
+		},
+	"perl-175": {
+		"os": "macOS",
+		"name": "Tahoe",
+		"arch": [ "x86-64", "arm64e" ],
+		"source": "https://github.com/apple-oss-distributions/perl/tree/perl-175",
+		"os_versions": [  "26.4", "26.5" ],
 		"perl_versions": [ "5.34.1" ],
 		"default": "5.34"
 		}
