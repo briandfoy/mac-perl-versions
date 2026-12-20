@@ -34,8 +34,8 @@ pull request.
 
 ## Switching perls
 
-Since Catalina, macOS ships with more than one version of perl. There's
-a default version noted in the JSON.
+Some releases between Snow Leopard and Sonoma ship with more than one
+version of perl. There's a default version noted in the JSON.
 
 Change the perl version through the `VERSIONER_PERL_VERSION` environment
 variable using the major and minor version:

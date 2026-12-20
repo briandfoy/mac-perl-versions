@@ -1,5 +1,5 @@
 {
-"_version": "20261219.001",
+"_version": "20261219.002",
 "_source": "https://github.com/briandfoy/mac-perl-versions",
 "_description": "Perl releases included in each release of Mac OS X, OS X, or macOS",
 "_data": {
@@ -78,7 +78,7 @@
 	"perl-51": {
 		"os": "Mac OS X",
 		"name": "Leopard",
-		"arch": ["x86", "x86-64"],
+		"arch": ["ppc", "x86", "x86-64"],
 		"source": "https://opensource.apple.com/source/perl/perl-51/",
 		"os_versions": [ "10.5", "10.5.1" ],
 		"perl_versions": [ "5.8.8" ],
@@ -87,16 +87,16 @@
 	"perl-51.1.2": {
 		"os": "Mac OS X",
 		"name": "Leopard",
-		"arch": ["x86", "x86-64"],
+		"arch": ["ppc", "x86", "x86-64"],
 		"source": "https://opensource.apple.com/source/perl/perl-51.1.2/",
-		"os_versions": [ "10.5", "10.5.1", "10.5.2", "10.5.3", "10.5.4", "10.5.5", "10.5.6" ],
+		"os_versions": [ "10.5.2", "10.5.3", "10.5.4", "10.5.5", "10.5.6" ],
 		"perl_versions": [ "5.8.8" ],
 		"default": "5.8"
 		},
 	"perl-51.1.4": {
 		"os": "Mac OS X",
 		"name": "Leopard",
-		"arch": ["x86", "x86-64"],
+		"arch": ["ppc", "x86", "x86-64"],
 		"source": "https://opensource.apple.com/source/perl/perl-51.1.4/",
 		"os_versions": [ "10.5.7", "10.5.8" ],
 		"perl_versions": [ "5.8.8" ],

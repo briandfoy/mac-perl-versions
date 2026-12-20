@@ -13,14 +13,14 @@ description: Update mac-perl-versions.json with the Apple perl project
 The data maps Apple's `perl` open-source project tags (e.g.
 `perl-169`) to the macOS releases that shipped them. Get the mapping
 from Apple's published source distributions, not from memory or
-release notes. Guessed tags have been wrong before: 15.2 was filed
+release notes. Tags have been wrong before: 15.2 was filed
 under perl-163 when it shipped perl-165.61.2.
 
 ## 1. Find where the data stops
 
 Read `mac-perl-versions.json`. Note the last `os_versions` entry and
 the last perl tag. Re-check the last two existing entries too, since
-the newest one may have been guessed.
+the newest one may be wrong.
 
 ## 2. List the macOS releases Apple has published
 
