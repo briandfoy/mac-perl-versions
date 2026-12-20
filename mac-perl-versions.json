@@ -1,5 +1,5 @@
 {
-"_version": "20261219.003",
+"_version": "20261219.004",
 "_source": "https://github.com/briandfoy/mac-perl-versions",
 "_description": "Perl releases included in each release of Mac OS X, OS X, or macOS",
 "_data": {
@@ -117,7 +117,7 @@
 		"arch": ["x86", "x86-64"],
 		"source": "https://opensource.apple.com/source/perl/perl-73/",
 		"os_versions": [ "10.7", "10.7.1", "10.7.2", "10.7.3", "10.7.4", "10.7.5" ],
-		"perl_versions": [ "5.10.1", "5.12.4" ],
+		"perl_versions": [ "5.10.1", "5.12.3" ],
 		"default": "5.12"
 		},
 	"perl-77.2": {
